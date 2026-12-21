@@ -1,0 +1,12 @@
+name: Volta Node.js update
+
+on:
+  schedule:
+    - cron: '0 15 * * 5'
+  workflow_dispatch:
+
+jobs:
+  volta-node-update:
+    uses: lpgera/workflows/.github/workflows/volta-node-update.yml@main
+    permissions:
+      contents: write
