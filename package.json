@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@matter/main": "^0.17.9",
-    "ws": "^8.22.0"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "@types/node": "^26.6.3",
